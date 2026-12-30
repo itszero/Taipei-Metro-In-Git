@@ -1,0 +1,467 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2524 2162" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei','Helvetica Neue',Arial,sans-serif">
+<title>Taipei Metro in Git</title>
+<rect width="2524" height="2162" fill="#0D1117"/>
+<text x="48" y="66" font-size="34" font-weight="700" fill="#E6EDF3">Taipei Metro in Git</text>
+<text x="48" y="96" font-size="16" fill="#8B949E">173 stations as commits, 11 lines as branches, oldest on the left. Vertical lines join the same station on two lines; an arrow means it is also on the line of that color.</text>
+<g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#F0826A" d="M192,229L612,229L2244,229C2299,229 2299,994 2354,994"/>
+<path stroke="#F0826A" d="M150,273L234,273L234,273C255,273 255,229 276,229"/>
+<path stroke="#F5334F" d="M570,404L1704,404L2244,404C2299,404 2299,994 2354,994"/>
+<path stroke="#F5334F" d="M780,448L780,448L780,448C801,448 801,404 822,404"/>
+<path stroke="#C9924A" d="M150,670L1872,670L2244,670C2299,670 2299,994 2354,994"/>
+<path stroke="#8FD14F" d="M1746,796L1872,796"/>
+<path stroke="#1FA97A" d="M570,950L1662,950L2244,950C2299,950 2299,994 2354,994"/>
+<path stroke="#1FA97A" d="M1536,994L1536,994L1536,994C1557,994 1557,950 1578,950"/>
+<path stroke="#FFDB2E" d="M948,1132L1494,1132L2244,1132C2299,1132 2299,994 2354,994"/>
+<path stroke="#C9B882" d="M1452,1370L1788,1370L2244,1370C2299,1370 2299,994 2354,994"/>
+<path stroke="#A874D6" d="M150,1414L1032,1414L2244,1414C2299,1414 2299,994 2354,994"/>
+<path stroke="#FFB02E" d="M738,1582L1578,1582L2244,1582C2299,1582 2299,994 2354,994"/>
+<path stroke="#FFB02E" d="M906,1626L1074,1626L1074,1626C1095,1626 1095,1582 1116,1582"/>
+<path stroke="#3D9BE9" d="M948,1946L1872,1946L2244,1946C2299,1946 2299,994 2354,994"/>
+<path stroke="#8CCBF2" d="M1410,2114L1872,2114"/>
+</g>
+<g fill="none" stroke-width="4.5">
+<path stroke="#F0826A" d="M612,229V316"/>
+<path stroke="#F5334F" d="M612,404V316"/>
+<path stroke="#C9924A" d="M1536,670V537"/>
+<path stroke="#F5334F" d="M1536,404V537"/>
+<path stroke="#8FD14F" d="M1872,796V733"/>
+<path stroke="#C9924A" d="M1872,670V733"/>
+<path stroke="#1FA97A" d="M696,950V810"/>
+<path stroke="#C9924A" d="M696,670V810"/>
+<path stroke="#FFDB2E" d="M1494,1132V1041"/>
+<path stroke="#1FA97A" d="M1494,950V1041"/>
+<path stroke="#C9B882" d="M1452,1370V1251"/>
+<path stroke="#FFDB2E" d="M1452,1132V1251"/>
+<path stroke="#A874D6" d="M948,1414V1273"/>
+<path stroke="#FFDB2E" d="M948,1132V1273"/>
+<path stroke="#A874D6" d="M990,1414V1498"/>
+<path stroke="#FFB02E" d="M990,1582V1498"/>
+<path stroke="#FFB02E" d="M1326,1582V1764"/>
+<path stroke="#3D9BE9" d="M1326,1946V1764"/>
+<path stroke="#8CCBF2" d="M1872,2114V2030"/>
+<path stroke="#3D9BE9" d="M1872,1946V2030"/>
+</g>
+<circle cx="192" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>崁頂 Kanding</title></circle>
+<circle cx="234" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡海新市鎮 Danhai New Town</title></circle>
+<circle cx="276" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>濱海沙崙 Binhai Shalun</title></circle>
+<circle cx="318" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>濱海義山 Binhai Yishan</title></circle>
+<circle cx="360" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡水行政中心 Tamsui District Office</title></circle>
+<circle cx="402" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>新市一路 Xinshi 1st Rd.</title></circle>
+<circle cx="444" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡金北新 Danjin Beixin</title></circle>
+<circle cx="486" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡江大學 Tamkang University</title></circle>
+<circle cx="528" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡金鄧公 Danjin Denggong</title></circle>
+<circle cx="570" cy="229" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>竿蓁林 Ganzhenlin</title></circle>
+<circle cx="612" cy="229" r="8.5" fill="#fff" stroke="#F0826A" stroke-width="4"><title>紅樹林 Hongshulin</title></circle>
+<circle cx="150" cy="273" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>淡水漁人碼頭 Tamsui Fisherman&#39;s Wharf</title></circle>
+<circle cx="192" cy="273" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>沙崙 Shalun</title></circle>
+<circle cx="234" cy="273" r="6.5" fill="#0D1117" stroke="#F0826A" stroke-width="3.5"><title>台北海洋大學 Taipei University of Marine Technology</title></circle>
+<circle cx="570" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>淡水 Tamsui</title></circle>
+<circle cx="612" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>紅樹林 Hongshulin</title></circle>
+<circle cx="654" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>竹圍 Zhuwei</title></circle>
+<circle cx="696" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>關渡 Guandu</title></circle>
+<circle cx="738" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>忠義 Zhongyi</title></circle>
+<circle cx="780" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>復興崗 Fuxinggang</title></circle>
+<circle cx="822" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>北投 Beitou</title></circle>
+<circle cx="864" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>奇岩 Qiyan</title></circle>
+<circle cx="906" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>唭哩岸 Qilian</title></circle>
+<circle cx="948" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>石牌 Shipai</title></circle>
+<circle cx="990" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>明德 Mingde</title></circle>
+<circle cx="1032" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>芝山 Zhishan</title></circle>
+<circle cx="1074" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>士林 Shilin</title></circle>
+<circle cx="1116" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>劍潭 Jiantan</title></circle>
+<circle cx="1158" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>圓山 Yuanshan</title></circle>
+<circle cx="1200" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>民權西路 Minquan W. Rd.</title></circle>
+<circle cx="1242" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>雙連 Shuanglian</title></circle>
+<circle cx="1284" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>中山 Zhongshan</title></circle>
+<circle cx="1326" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>台北車站 Taipei Main Station</title></circle>
+<circle cx="1368" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>台大醫院 NTU Hospital</title></circle>
+<circle cx="1410" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>中正紀念堂 Chiang Kai-Shek Memorial Hall</title></circle>
+<circle cx="1452" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>東門 Dongmen</title></circle>
+<circle cx="1494" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>大安森林公園 Daan Park</title></circle>
+<circle cx="1536" cy="404" r="8.5" fill="#fff" stroke="#F5334F" stroke-width="4"><title>大安 Daan</title></circle>
+<circle cx="1578" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>信義安和 Xinyi Anhe</title></circle>
+<circle cx="1620" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>台北101/世貿 Taipei 101/World Trade Center</title></circle>
+<circle cx="1662" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>象山 Xiangshan</title></circle>
+<circle cx="1704" cy="404" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>廣慈/奉天宮 Guangci/Fengtian Temple</title></circle>
+<circle cx="780" cy="448" r="6.5" fill="#0D1117" stroke="#F5334F" stroke-width="3.5"><title>新北投 Xinbeitou</title></circle>
+<circle cx="150" cy="670" r="8.5" fill="#3D9BE9" stroke="#C9924A" stroke-width="4"><title>南港展覽館 Taipei Nangang Exhibition Center</title></circle>
+<circle cx="192" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>南港軟體園區 Nangang Software Park</title></circle>
+<circle cx="234" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>東湖 Donghu</title></circle>
+<circle cx="276" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>葫洲 Huzhou</title></circle>
+<circle cx="318" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>大湖公園 Dahu Park</title></circle>
+<circle cx="360" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>內湖 Neihu</title></circle>
+<circle cx="402" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>文德 Wende</title></circle>
+<circle cx="444" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>港墘 Gangqian</title></circle>
+<circle cx="486" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>西湖 Xihu</title></circle>
+<circle cx="528" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>劍南路 Jiannan Rd.</title></circle>
+<circle cx="570" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>大直 Dazhi</title></circle>
+<circle cx="612" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>松山機場 Songshan Airport</title></circle>
+<circle cx="654" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>中山國中 Zhongshan Junior High School</title></circle>
+<circle cx="696" cy="670" r="8.5" fill="#fff" stroke="#C9924A" stroke-width="4"><title>南京復興 Nanjing Fuxing</title></circle>
+<circle cx="738" cy="670" r="8.5" fill="#3D9BE9" stroke="#C9924A" stroke-width="4"><title>忠孝復興 Zhongxiao Fuxing</title></circle>
+<circle cx="1536" cy="670" r="8.5" fill="#fff" stroke="#C9924A" stroke-width="4"><title>大安 Daan</title></circle>
+<circle cx="1578" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>科技大樓 Technology Building</title></circle>
+<circle cx="1620" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>六張犁 Liuzhangli</title></circle>
+<circle cx="1662" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>麟光 Linguang</title></circle>
+<circle cx="1704" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>辛亥 Xinhai</title></circle>
+<circle cx="1746" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>萬芳醫院 Wanfang Hospital</title></circle>
+<circle cx="1788" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>萬芳社區 Wanfang Community</title></circle>
+<circle cx="1830" cy="670" r="6.5" fill="#0D1117" stroke="#C9924A" stroke-width="3.5"><title>木柵 Muzha</title></circle>
+<circle cx="1872" cy="670" r="8.5" fill="#fff" stroke="#C9924A" stroke-width="4"><title>動物園 Taipei Zoo</title></circle>
+<circle cx="1746" cy="796" r="6.5" fill="#0D1117" stroke="#8FD14F" stroke-width="3.5"><title>貓空 Maokong</title></circle>
+<circle cx="1788" cy="796" r="6.5" fill="#0D1117" stroke="#8FD14F" stroke-width="3.5"><title>指南宮 Zhinan Temple</title></circle>
+<circle cx="1830" cy="796" r="6.5" fill="#0D1117" stroke="#8FD14F" stroke-width="3.5"><title>動物園南 Taipei Zoo South</title></circle>
+<circle cx="1872" cy="796" r="8.5" fill="#fff" stroke="#8FD14F" stroke-width="4"><title>動物園 Taipei Zoo</title></circle>
+<circle cx="570" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>松山 Songshan</title></circle>
+<circle cx="612" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>南京三民 Nanjing Sanmin</title></circle>
+<circle cx="654" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>台北小巨蛋 Taipei Arena</title></circle>
+<circle cx="696" cy="950" r="8.5" fill="#fff" stroke="#1FA97A" stroke-width="4"><title>南京復興 Nanjing Fuxing</title></circle>
+<circle cx="738" cy="950" r="8.5" fill="#fff" stroke="#1FA97A" stroke-width="4"><title>松江南京 Songjiang Nanjing</title></circle>
+<circle cx="780" cy="950" r="8.5" fill="#F5334F" stroke="#1FA97A" stroke-width="4"><title>中山 Zhongshan</title></circle>
+<circle cx="822" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>北門 Beimen</title></circle>
+<circle cx="864" cy="950" r="8.5" fill="#3D9BE9" stroke="#1FA97A" stroke-width="4"><title>西門 Ximen</title></circle>
+<circle cx="906" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>小南門 Xiaonanmen</title></circle>
+<circle cx="948" cy="950" r="8.5" fill="#F5334F" stroke="#1FA97A" stroke-width="4"><title>中正紀念堂 Chiang Kai-Shek Memorial Hall</title></circle>
+<circle cx="990" cy="950" r="8.5" fill="#fff" stroke="#1FA97A" stroke-width="4"><title>古亭 Guting</title></circle>
+<circle cx="1032" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>台電大樓 Taipower Building</title></circle>
+<circle cx="1074" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>公館 Gongguan</title></circle>
+<circle cx="1116" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>萬隆 Wanlong</title></circle>
+<circle cx="1158" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>景美 Jingmei</title></circle>
+<circle cx="1494" cy="950" r="8.5" fill="#fff" stroke="#1FA97A" stroke-width="4"><title>大坪林 Dapinglin</title></circle>
+<circle cx="1578" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>七張 Qizhang</title></circle>
+<circle cx="1620" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>新店區公所 Xindian District Office</title></circle>
+<circle cx="1662" cy="950" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>新店 Xindian</title></circle>
+<circle cx="1536" cy="994" r="6.5" fill="#0D1117" stroke="#1FA97A" stroke-width="3.5"><title>小碧潭 Xiaobitan</title></circle>
+<circle cx="948" cy="1132" r="8.5" fill="#fff" stroke="#FFDB2E" stroke-width="4"><title>新北產業園區 New Taipei Industrial Park</title></circle>
+<circle cx="990" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>幸福 Xingfu</title></circle>
+<circle cx="1032" cy="1132" r="8.5" fill="#FFB02E" stroke="#FFDB2E" stroke-width="4"><title>頭前庄 Touqianzhuang</title></circle>
+<circle cx="1074" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>新埔民生 Xinpu Minsheng</title></circle>
+<circle cx="1116" cy="1132" r="8.5" fill="#3D9BE9" stroke="#FFDB2E" stroke-width="4"><title>板橋 Banqiao</title></circle>
+<circle cx="1158" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>板新 Banxin</title></circle>
+<circle cx="1200" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>中原 Zhongyuan</title></circle>
+<circle cx="1242" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>橋和 Qiaohe</title></circle>
+<circle cx="1284" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>中和 Zhonghe</title></circle>
+<circle cx="1326" cy="1132" r="8.5" fill="#FFB02E" stroke="#FFDB2E" stroke-width="4"><title>景安 Jingan</title></circle>
+<circle cx="1368" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>景平 Jingping</title></circle>
+<circle cx="1410" cy="1132" r="6.5" fill="#0D1117" stroke="#FFDB2E" stroke-width="3.5"><title>秀朗橋 Xiulang Bridge</title></circle>
+<circle cx="1452" cy="1132" r="8.5" fill="#fff" stroke="#FFDB2E" stroke-width="4"><title>十四張 Shisizhang</title></circle>
+<circle cx="1494" cy="1132" r="8.5" fill="#fff" stroke="#FFDB2E" stroke-width="4"><title>大坪林 Dapinglin</title></circle>
+<circle cx="1452" cy="1370" r="8.5" fill="#fff" stroke="#C9B882" stroke-width="4"><title>十四張 Shisizhang</title></circle>
+<circle cx="1494" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>新和國小 Xinhe Elementary School</title></circle>
+<circle cx="1536" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>陽光運動公園 Sunshine Sports Park</title></circle>
+<circle cx="1578" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>安康 Ankang</title></circle>
+<circle cx="1620" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>景文科大 Jinwen University of Science and Technology</title></circle>
+<circle cx="1662" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>耕莘安康院區 Cardinal Tien Hospital An Kang Branch</title></circle>
+<circle cx="1704" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>台北小城 Taipei Xiaocheng</title></circle>
+<circle cx="1746" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>玫瑰中國城 Rose China Town</title></circle>
+<circle cx="1788" cy="1370" r="6.5" fill="#0D1117" stroke="#C9B882" stroke-width="3.5"><title>雙城 Shuangcheng</title></circle>
+<circle cx="150" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>老街溪 Laojie River</title></circle>
+<circle cx="192" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>環北 Huanbei</title></circle>
+<circle cx="234" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>興南 Xingnan</title></circle>
+<circle cx="276" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>桃園體育園區 Taoyuan Sports Park</title></circle>
+<circle cx="318" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>高鐵桃園 Taoyuan HSR</title></circle>
+<circle cx="360" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>領航 Linghang</title></circle>
+<circle cx="402" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>橫山 Hengshan</title></circle>
+<circle cx="444" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>大園 Dayuan</title></circle>
+<circle cx="486" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>機場旅館 Airport Hotel</title></circle>
+<circle cx="528" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>機場第二航廈 Airport Terminal 2</title></circle>
+<circle cx="570" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>機場第一航廈 Airport Terminal 1</title></circle>
+<circle cx="612" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>坑口 Kengkou</title></circle>
+<circle cx="654" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>山鼻 Shanbi</title></circle>
+<circle cx="696" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>林口 Linkou</title></circle>
+<circle cx="738" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>長庚醫院 Chang Gung Memorial Hospital</title></circle>
+<circle cx="780" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>體育大學 National Taiwan Sport University</title></circle>
+<circle cx="822" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>泰山貴和 Taishan Guihe</title></circle>
+<circle cx="864" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>泰山 Taishan</title></circle>
+<circle cx="906" cy="1414" r="6.5" fill="#0D1117" stroke="#A874D6" stroke-width="3.5"><title>新莊副都心 Xinzhuang Fuduxin</title></circle>
+<circle cx="948" cy="1414" r="8.5" fill="#fff" stroke="#A874D6" stroke-width="4"><title>新北產業園區 New Taipei Industrial Park</title></circle>
+<circle cx="990" cy="1414" r="8.5" fill="#fff" stroke="#A874D6" stroke-width="4"><title>三重 Sanchong</title></circle>
+<circle cx="1032" cy="1414" r="8.5" fill="#F5334F" stroke="#A874D6" stroke-width="4"><title>台北車站 Taipei Main Station</title></circle>
+<circle cx="738" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>迴龍 Huilong</title></circle>
+<circle cx="780" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>丹鳳 Danfeng</title></circle>
+<circle cx="822" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>輔大 Fu Jen University</title></circle>
+<circle cx="864" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>新莊 Xinzhuang</title></circle>
+<circle cx="906" cy="1582" r="8.5" fill="#fff" stroke="#FFB02E" stroke-width="4"><title>頭前庄 Touqianzhuang</title></circle>
+<circle cx="948" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>先嗇宮 Xianse Temple</title></circle>
+<circle cx="990" cy="1582" r="8.5" fill="#fff" stroke="#FFB02E" stroke-width="4"><title>三重 Sanchong</title></circle>
+<circle cx="1032" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>菜寮 Cailiao</title></circle>
+<circle cx="1074" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>台北橋 Taipei Bridge</title></circle>
+<circle cx="1116" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>大橋頭 Daqiaotou</title></circle>
+<circle cx="1158" cy="1582" r="8.5" fill="#F5334F" stroke="#FFB02E" stroke-width="4"><title>民權西路 Minquan W. Rd.</title></circle>
+<circle cx="1200" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>中山國小 Zhongshan Elementary School</title></circle>
+<circle cx="1242" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>行天宮 Xingtian Temple</title></circle>
+<circle cx="1284" cy="1582" r="8.5" fill="#1FA97A" stroke="#FFB02E" stroke-width="4"><title>松江南京 Songjiang Nanjing</title></circle>
+<circle cx="1326" cy="1582" r="8.5" fill="#fff" stroke="#FFB02E" stroke-width="4"><title>忠孝新生 Zhongxiao Xinsheng</title></circle>
+<circle cx="1368" cy="1582" r="8.5" fill="#F5334F" stroke="#FFB02E" stroke-width="4"><title>東門 Dongmen</title></circle>
+<circle cx="1410" cy="1582" r="8.5" fill="#1FA97A" stroke="#FFB02E" stroke-width="4"><title>古亭 Guting</title></circle>
+<circle cx="1452" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>頂溪 Dingxi</title></circle>
+<circle cx="1494" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>永安市場 Yongan Market</title></circle>
+<circle cx="1536" cy="1582" r="8.5" fill="#fff" stroke="#FFB02E" stroke-width="4"><title>景安 Jingan</title></circle>
+<circle cx="1578" cy="1582" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>南勢角 Nanshijiao</title></circle>
+<circle cx="906" cy="1626" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>蘆洲 Luzhou</title></circle>
+<circle cx="948" cy="1626" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>三民高中 Sanmin Senior High School</title></circle>
+<circle cx="990" cy="1626" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>徐匯中學 St.lgnatius High School</title></circle>
+<circle cx="1032" cy="1626" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>三和國中 Sanhe Junior High School</title></circle>
+<circle cx="1074" cy="1626" r="6.5" fill="#0D1117" stroke="#FFB02E" stroke-width="3.5"><title>三重國小 Sanchong Elementary School</title></circle>
+<circle cx="948" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>南港展覽館 Taipei Nangang Exhibition Center</title></circle>
+<circle cx="990" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>南港 Nangang</title></circle>
+<circle cx="1032" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>昆陽 Kunyang</title></circle>
+<circle cx="1074" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>後山埤 Houshanpi</title></circle>
+<circle cx="1116" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>永春 Yongchun</title></circle>
+<circle cx="1158" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>市政府 Taipei City Hall</title></circle>
+<circle cx="1200" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>國父紀念館 Sun Yat-Sen Memorial Hall</title></circle>
+<circle cx="1242" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>忠孝敦化 Zhongxiao Dunhua</title></circle>
+<circle cx="1284" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>忠孝復興 Zhongxiao Fuxing</title></circle>
+<circle cx="1326" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>忠孝新生 Zhongxiao Xinsheng</title></circle>
+<circle cx="1368" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>善導寺 Shandao Temple</title></circle>
+<circle cx="1410" cy="1946" r="8.5" fill="#F5334F" stroke="#3D9BE9" stroke-width="4"><title>台北車站 Taipei Main Station</title></circle>
+<circle cx="1452" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>西門 Ximen</title></circle>
+<circle cx="1494" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>龍山寺 Longshan Temple</title></circle>
+<circle cx="1536" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>江子翠 Jiangzicui</title></circle>
+<circle cx="1578" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>新埔 Xinpu</title></circle>
+<circle cx="1620" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>板橋 Banqiao</title></circle>
+<circle cx="1662" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>府中 Fuzhong</title></circle>
+<circle cx="1704" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>亞東醫院 Far Eastern Hospital</title></circle>
+<circle cx="1746" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>海山 Haishan</title></circle>
+<circle cx="1788" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>土城 Tucheng</title></circle>
+<circle cx="1830" cy="1946" r="6.5" fill="#0D1117" stroke="#3D9BE9" stroke-width="3.5"><title>永寧 Yongning</title></circle>
+<circle cx="1872" cy="1946" r="8.5" fill="#fff" stroke="#3D9BE9" stroke-width="4"><title>頂埔 Dingpu</title></circle>
+<circle cx="1410" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>鶯桃福德 Yingtao Fude</title></circle>
+<circle cx="1452" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>永吉公園 Yongji Park</title></circle>
+<circle cx="1494" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>國華 Guohua</title></circle>
+<circle cx="1536" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>陶瓷老街 Ceramics Old Street</title></circle>
+<circle cx="1578" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>鶯歌車站 Yingge Station</title></circle>
+<circle cx="1620" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>台北大學 National Taipei University</title></circle>
+<circle cx="1662" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>三峽 Sanxia</title></circle>
+<circle cx="1704" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>龍埔 Longpu</title></circle>
+<circle cx="1746" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>橫溪 Hengxi</title></circle>
+<circle cx="1788" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>長壽山 Changshoushan</title></circle>
+<circle cx="1830" cy="2114" r="6.5" fill="#0D1117" stroke="#8CCBF2" stroke-width="3.5"><title>媽祖田 Mazutian</title></circle>
+<circle cx="1872" cy="2114" r="8.5" fill="#fff" stroke="#8CCBF2" stroke-width="4"><title>頂埔 Dingpu</title></circle>
+<g font-size="15" stroke="#0D1117" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+<text x="176" y="234" text-anchor="end" fill="#F0826A" font-size="13">淡海輕軌</text>
+<text x="200" y="215" transform="rotate(-45 200 215)" fill="#E6EDF3">崁頂<tspan x="200" dy="13" font-size="10.5" fill="#8B949E">Kanding</tspan></text>
+<text x="242" y="215" transform="rotate(-45 242 215)" fill="#E6EDF3">淡海新市鎮<tspan x="242" dy="13" font-size="10.5" fill="#8B949E">Danhai New Town</tspan></text>
+<text x="284" y="215" transform="rotate(-45 284 215)" fill="#E6EDF3">濱海沙崙<tspan x="284" dy="13" font-size="10.5" fill="#8B949E">Binhai Shalun</tspan></text>
+<text x="326" y="215" transform="rotate(-45 326 215)" fill="#E6EDF3">濱海義山<tspan x="326" dy="13" font-size="10.5" fill="#8B949E">Binhai Yishan</tspan></text>
+<text x="368" y="215" transform="rotate(-45 368 215)" fill="#E6EDF3">淡水行政中心<tspan x="368" dy="13" font-size="10.5" fill="#8B949E">Tamsui District Office</tspan></text>
+<text x="410" y="215" transform="rotate(-45 410 215)" fill="#E6EDF3">新市一路<tspan x="410" dy="13" font-size="10.5" fill="#8B949E">Xinshi 1st Rd.</tspan></text>
+<text x="452" y="215" transform="rotate(-45 452 215)" fill="#E6EDF3">淡金北新<tspan x="452" dy="13" font-size="10.5" fill="#8B949E">Danjin Beixin</tspan></text>
+<text x="494" y="215" transform="rotate(-45 494 215)" fill="#E6EDF3">淡江大學<tspan x="494" dy="13" font-size="10.5" fill="#8B949E">Tamkang University</tspan></text>
+<text x="536" y="215" transform="rotate(-45 536 215)" fill="#E6EDF3">淡金鄧公<tspan x="536" dy="13" font-size="10.5" fill="#8B949E">Danjin Denggong</tspan></text>
+<text x="578" y="215" transform="rotate(-45 578 215)" fill="#E6EDF3">竿蓁林<tspan x="578" dy="13" font-size="10.5" fill="#8B949E">Ganzhenlin</tspan></text>
+<text x="620" y="215" transform="rotate(-45 620 215)" fill="#E6EDF3">紅樹林<tspan x="620" dy="13" font-size="10.5" fill="#8B949E">Hongshulin</tspan></text>
+<text x="154" y="293" transform="rotate(45 154 293)" fill="#E6EDF3">淡水漁人碼頭<tspan x="154" dy="13" font-size="10.5" fill="#8B949E">Tamsui Fisherman&#39;s Wharf</tspan></text>
+<text x="196" y="293" transform="rotate(45 196 293)" fill="#E6EDF3">沙崙<tspan x="196" dy="13" font-size="10.5" fill="#8B949E">Shalun</tspan></text>
+<text x="238" y="293" transform="rotate(45 238 293)" fill="#E6EDF3">台北海洋大學<tspan x="238" dy="13" font-size="10.5" fill="#8B949E">Taipei University of Marine Technology</tspan></text>
+<text x="554" y="409" text-anchor="end" fill="#F5334F" font-size="13">淡水信義線</text>
+<text x="578" y="390" transform="rotate(-45 578 390)" fill="#E6EDF3">淡水<tspan x="578" dy="13" font-size="10.5" fill="#8B949E">Tamsui</tspan></text>
+<text x="620" y="390" transform="rotate(-45 620 390)" fill="#E6EDF3">紅樹林<tspan x="620" dy="13" font-size="10.5" fill="#8B949E">Hongshulin</tspan></text>
+<text x="662" y="390" transform="rotate(-45 662 390)" fill="#E6EDF3">竹圍<tspan x="662" dy="13" font-size="10.5" fill="#8B949E">Zhuwei</tspan></text>
+<text x="704" y="390" transform="rotate(-45 704 390)" fill="#E6EDF3">關渡<tspan x="704" dy="13" font-size="10.5" fill="#8B949E">Guandu</tspan></text>
+<text x="746" y="390" transform="rotate(-45 746 390)" fill="#E6EDF3">忠義<tspan x="746" dy="13" font-size="10.5" fill="#8B949E">Zhongyi</tspan></text>
+<text x="788" y="390" transform="rotate(-45 788 390)" fill="#E6EDF3">復興崗<tspan x="788" dy="13" font-size="10.5" fill="#8B949E">Fuxinggang</tspan></text>
+<text x="830" y="390" transform="rotate(-45 830 390)" fill="#E6EDF3">北投<tspan x="830" dy="13" font-size="10.5" fill="#8B949E">Beitou</tspan></text>
+<text x="872" y="390" transform="rotate(-45 872 390)" fill="#E6EDF3">奇岩<tspan x="872" dy="13" font-size="10.5" fill="#8B949E">Qiyan</tspan></text>
+<text x="914" y="390" transform="rotate(-45 914 390)" fill="#E6EDF3">唭哩岸<tspan x="914" dy="13" font-size="10.5" fill="#8B949E">Qilian</tspan></text>
+<text x="956" y="390" transform="rotate(-45 956 390)" fill="#E6EDF3">石牌<tspan x="956" dy="13" font-size="10.5" fill="#8B949E">Shipai</tspan></text>
+<text x="998" y="390" transform="rotate(-45 998 390)" fill="#E6EDF3">明德<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Mingde</tspan></text>
+<text x="1040" y="390" transform="rotate(-45 1040 390)" fill="#E6EDF3">芝山<tspan x="1040" dy="13" font-size="10.5" fill="#8B949E">Zhishan</tspan></text>
+<text x="1082" y="390" transform="rotate(-45 1082 390)" fill="#E6EDF3">士林<tspan x="1082" dy="13" font-size="10.5" fill="#8B949E">Shilin</tspan></text>
+<text x="1124" y="390" transform="rotate(-45 1124 390)" fill="#E6EDF3">劍潭<tspan x="1124" dy="13" font-size="10.5" fill="#8B949E">Jiantan</tspan></text>
+<text x="1166" y="390" transform="rotate(-45 1166 390)" fill="#E6EDF3">圓山<tspan x="1166" dy="13" font-size="10.5" fill="#8B949E">Yuanshan</tspan></text>
+<text x="1208" y="390" transform="rotate(-45 1208 390)" fill="#E6EDF3">民權西路<tspan x="1208" dy="13" font-size="10.5" fill="#8B949E">Minquan W. Rd.</tspan></text>
+<text x="1250" y="390" transform="rotate(-45 1250 390)" fill="#E6EDF3">雙連<tspan x="1250" dy="13" font-size="10.5" fill="#8B949E">Shuanglian</tspan></text>
+<text x="1292" y="390" transform="rotate(-45 1292 390)" fill="#E6EDF3">中山<tspan x="1292" dy="13" font-size="10.5" fill="#8B949E">Zhongshan</tspan></text>
+<text x="1334" y="390" transform="rotate(-45 1334 390)" fill="#E6EDF3">台北車站<tspan x="1334" dy="13" font-size="10.5" fill="#8B949E">Taipei Main Station</tspan></text>
+<text x="1376" y="390" transform="rotate(-45 1376 390)" fill="#E6EDF3">台大醫院<tspan x="1376" dy="13" font-size="10.5" fill="#8B949E">NTU Hospital</tspan></text>
+<text x="1418" y="390" transform="rotate(-45 1418 390)" fill="#E6EDF3">中正紀念堂<tspan x="1418" dy="13" font-size="10.5" fill="#8B949E">Chiang Kai-Shek Memorial Hall</tspan></text>
+<text x="1460" y="390" transform="rotate(-45 1460 390)" fill="#E6EDF3">東門<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Dongmen</tspan></text>
+<text x="1502" y="390" transform="rotate(-45 1502 390)" fill="#E6EDF3">大安森林公園<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Daan Park</tspan></text>
+<text x="1544" y="390" transform="rotate(-45 1544 390)" fill="#E6EDF3">大安<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Daan</tspan></text>
+<text x="1586" y="390" transform="rotate(-45 1586 390)" fill="#E6EDF3">信義安和<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Xinyi Anhe</tspan></text>
+<text x="1628" y="390" transform="rotate(-45 1628 390)" fill="#E6EDF3">台北101/世貿<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">Taipei 101/World Trade Center</tspan></text>
+<text x="1670" y="390" transform="rotate(-45 1670 390)" fill="#E6EDF3">象山<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Xiangshan</tspan></text>
+<text x="1712" y="390" transform="rotate(-45 1712 390)" fill="#E6EDF3">廣慈/奉天宮<tspan x="1712" dy="13" font-size="10.5" fill="#8B949E">Guangci/Fengtian Temple</tspan></text>
+<text x="784" y="468" transform="rotate(45 784 468)" fill="#E6EDF3">新北投<tspan x="784" dy="13" font-size="10.5" fill="#8B949E">Xinbeitou</tspan></text>
+<text x="134" y="675" text-anchor="end" fill="#C9924A" font-size="13">文湖線</text>
+<text x="158" y="656" transform="rotate(-45 158 656)" fill="#3D9BE9">南港展覽館<tspan dx="4" font-weight="700">→</tspan><tspan x="158" dy="13" font-size="10.5" fill="#3D9BE9">Taipei Nangang Exhibition Center</tspan></text>
+<text x="200" y="656" transform="rotate(-45 200 656)" fill="#E6EDF3">南港軟體園區<tspan x="200" dy="13" font-size="10.5" fill="#8B949E">Nangang Software Park</tspan></text>
+<text x="242" y="656" transform="rotate(-45 242 656)" fill="#E6EDF3">東湖<tspan x="242" dy="13" font-size="10.5" fill="#8B949E">Donghu</tspan></text>
+<text x="284" y="656" transform="rotate(-45 284 656)" fill="#E6EDF3">葫洲<tspan x="284" dy="13" font-size="10.5" fill="#8B949E">Huzhou</tspan></text>
+<text x="326" y="656" transform="rotate(-45 326 656)" fill="#E6EDF3">大湖公園<tspan x="326" dy="13" font-size="10.5" fill="#8B949E">Dahu Park</tspan></text>
+<text x="368" y="656" transform="rotate(-45 368 656)" fill="#E6EDF3">內湖<tspan x="368" dy="13" font-size="10.5" fill="#8B949E">Neihu</tspan></text>
+<text x="410" y="656" transform="rotate(-45 410 656)" fill="#E6EDF3">文德<tspan x="410" dy="13" font-size="10.5" fill="#8B949E">Wende</tspan></text>
+<text x="452" y="656" transform="rotate(-45 452 656)" fill="#E6EDF3">港墘<tspan x="452" dy="13" font-size="10.5" fill="#8B949E">Gangqian</tspan></text>
+<text x="494" y="656" transform="rotate(-45 494 656)" fill="#E6EDF3">西湖<tspan x="494" dy="13" font-size="10.5" fill="#8B949E">Xihu</tspan></text>
+<text x="536" y="656" transform="rotate(-45 536 656)" fill="#E6EDF3">劍南路<tspan x="536" dy="13" font-size="10.5" fill="#8B949E">Jiannan Rd.</tspan></text>
+<text x="578" y="656" transform="rotate(-45 578 656)" fill="#E6EDF3">大直<tspan x="578" dy="13" font-size="10.5" fill="#8B949E">Dazhi</tspan></text>
+<text x="620" y="656" transform="rotate(-45 620 656)" fill="#E6EDF3">松山機場<tspan x="620" dy="13" font-size="10.5" fill="#8B949E">Songshan Airport</tspan></text>
+<text x="662" y="656" transform="rotate(-45 662 656)" fill="#E6EDF3">中山國中<tspan x="662" dy="13" font-size="10.5" fill="#8B949E">Zhongshan Junior High School</tspan></text>
+<text x="704" y="656" transform="rotate(-45 704 656)" fill="#E6EDF3">南京復興<tspan x="704" dy="13" font-size="10.5" fill="#8B949E">Nanjing Fuxing</tspan></text>
+<text x="746" y="656" transform="rotate(-45 746 656)" fill="#3D9BE9">忠孝復興<tspan dx="4" font-weight="700">→</tspan><tspan x="746" dy="13" font-size="10.5" fill="#3D9BE9">Zhongxiao Fuxing</tspan></text>
+<text x="1544" y="656" transform="rotate(-45 1544 656)" fill="#E6EDF3">大安<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Daan</tspan></text>
+<text x="1586" y="656" transform="rotate(-45 1586 656)" fill="#E6EDF3">科技大樓<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Technology Building</tspan></text>
+<text x="1628" y="656" transform="rotate(-45 1628 656)" fill="#E6EDF3">六張犁<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">Liuzhangli</tspan></text>
+<text x="1670" y="656" transform="rotate(-45 1670 656)" fill="#E6EDF3">麟光<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Linguang</tspan></text>
+<text x="1712" y="656" transform="rotate(-45 1712 656)" fill="#E6EDF3">辛亥<tspan x="1712" dy="13" font-size="10.5" fill="#8B949E">Xinhai</tspan></text>
+<text x="1754" y="656" transform="rotate(-45 1754 656)" fill="#E6EDF3">萬芳醫院<tspan x="1754" dy="13" font-size="10.5" fill="#8B949E">Wanfang Hospital</tspan></text>
+<text x="1796" y="656" transform="rotate(-45 1796 656)" fill="#E6EDF3">萬芳社區<tspan x="1796" dy="13" font-size="10.5" fill="#8B949E">Wanfang Community</tspan></text>
+<text x="1838" y="656" transform="rotate(-45 1838 656)" fill="#E6EDF3">木柵<tspan x="1838" dy="13" font-size="10.5" fill="#8B949E">Muzha</tspan></text>
+<text x="1880" y="656" transform="rotate(-45 1880 656)" fill="#E6EDF3">動物園<tspan x="1880" dy="13" font-size="10.5" fill="#8B949E">Taipei Zoo</tspan></text>
+<text x="1730" y="801" text-anchor="end" fill="#8FD14F" font-size="13">貓空纜車</text>
+<text x="1754" y="782" transform="rotate(-45 1754 782)" fill="#E6EDF3">貓空<tspan x="1754" dy="13" font-size="10.5" fill="#8B949E">Maokong</tspan></text>
+<text x="1796" y="782" transform="rotate(-45 1796 782)" fill="#E6EDF3">指南宮<tspan x="1796" dy="13" font-size="10.5" fill="#8B949E">Zhinan Temple</tspan></text>
+<text x="1838" y="782" transform="rotate(-45 1838 782)" fill="#E6EDF3">動物園南<tspan x="1838" dy="13" font-size="10.5" fill="#8B949E">Taipei Zoo South</tspan></text>
+<text x="1880" y="782" transform="rotate(-45 1880 782)" fill="#E6EDF3">動物園<tspan x="1880" dy="13" font-size="10.5" fill="#8B949E">Taipei Zoo</tspan></text>
+<text x="554" y="955" text-anchor="end" fill="#1FA97A" font-size="13">松山新店線</text>
+<text x="578" y="936" transform="rotate(-45 578 936)" fill="#E6EDF3">松山<tspan x="578" dy="13" font-size="10.5" fill="#8B949E">Songshan</tspan></text>
+<text x="620" y="936" transform="rotate(-45 620 936)" fill="#E6EDF3">南京三民<tspan x="620" dy="13" font-size="10.5" fill="#8B949E">Nanjing Sanmin</tspan></text>
+<text x="662" y="936" transform="rotate(-45 662 936)" fill="#E6EDF3">台北小巨蛋<tspan x="662" dy="13" font-size="10.5" fill="#8B949E">Taipei Arena</tspan></text>
+<text x="704" y="936" transform="rotate(-45 704 936)" fill="#E6EDF3">南京復興<tspan x="704" dy="13" font-size="10.5" fill="#8B949E">Nanjing Fuxing</tspan></text>
+<text x="746" y="936" transform="rotate(-45 746 936)" fill="#E6EDF3">松江南京<tspan x="746" dy="13" font-size="10.5" fill="#8B949E">Songjiang Nanjing</tspan></text>
+<text x="788" y="936" transform="rotate(-45 788 936)" fill="#F5334F">中山<tspan dx="4" font-weight="700">→</tspan><tspan x="788" dy="13" font-size="10.5" fill="#F5334F">Zhongshan</tspan></text>
+<text x="830" y="936" transform="rotate(-45 830 936)" fill="#E6EDF3">北門<tspan x="830" dy="13" font-size="10.5" fill="#8B949E">Beimen</tspan></text>
+<text x="872" y="936" transform="rotate(-45 872 936)" fill="#3D9BE9">西門<tspan dx="4" font-weight="700">→</tspan><tspan x="872" dy="13" font-size="10.5" fill="#3D9BE9">Ximen</tspan></text>
+<text x="914" y="936" transform="rotate(-45 914 936)" fill="#E6EDF3">小南門<tspan x="914" dy="13" font-size="10.5" fill="#8B949E">Xiaonanmen</tspan></text>
+<text x="956" y="936" transform="rotate(-45 956 936)" fill="#F5334F">中正紀念堂<tspan dx="4" font-weight="700">→</tspan><tspan x="956" dy="13" font-size="10.5" fill="#F5334F">Chiang Kai-Shek Memorial Hall</tspan></text>
+<text x="998" y="936" transform="rotate(-45 998 936)" fill="#E6EDF3">古亭<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Guting</tspan></text>
+<text x="1040" y="936" transform="rotate(-45 1040 936)" fill="#E6EDF3">台電大樓<tspan x="1040" dy="13" font-size="10.5" fill="#8B949E">Taipower Building</tspan></text>
+<text x="1082" y="936" transform="rotate(-45 1082 936)" fill="#E6EDF3">公館<tspan x="1082" dy="13" font-size="10.5" fill="#8B949E">Gongguan</tspan></text>
+<text x="1124" y="936" transform="rotate(-45 1124 936)" fill="#E6EDF3">萬隆<tspan x="1124" dy="13" font-size="10.5" fill="#8B949E">Wanlong</tspan></text>
+<text x="1166" y="936" transform="rotate(-45 1166 936)" fill="#E6EDF3">景美<tspan x="1166" dy="13" font-size="10.5" fill="#8B949E">Jingmei</tspan></text>
+<text x="1502" y="936" transform="rotate(-45 1502 936)" fill="#E6EDF3">大坪林<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Dapinglin</tspan></text>
+<text x="1586" y="936" transform="rotate(-45 1586 936)" fill="#E6EDF3">七張<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Qizhang</tspan></text>
+<text x="1628" y="936" transform="rotate(-45 1628 936)" fill="#E6EDF3">新店區公所<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">Xindian District Office</tspan></text>
+<text x="1670" y="936" transform="rotate(-45 1670 936)" fill="#E6EDF3">新店<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Xindian</tspan></text>
+<text x="1540" y="1014" transform="rotate(45 1540 1014)" fill="#E6EDF3">小碧潭<tspan x="1540" dy="13" font-size="10.5" fill="#8B949E">Xiaobitan</tspan></text>
+<text x="932" y="1137" text-anchor="end" fill="#FFDB2E" font-size="13">環狀線</text>
+<text x="956" y="1118" transform="rotate(-45 956 1118)" fill="#E6EDF3">新北產業園區<tspan x="956" dy="13" font-size="10.5" fill="#8B949E">New Taipei Industrial Park</tspan></text>
+<text x="998" y="1118" transform="rotate(-45 998 1118)" fill="#E6EDF3">幸福<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Xingfu</tspan></text>
+<text x="1040" y="1118" transform="rotate(-45 1040 1118)" fill="#FFB02E">頭前庄<tspan dx="4" font-weight="700">→</tspan><tspan x="1040" dy="13" font-size="10.5" fill="#FFB02E">Touqianzhuang</tspan></text>
+<text x="1082" y="1118" transform="rotate(-45 1082 1118)" fill="#E6EDF3">新埔民生<tspan x="1082" dy="13" font-size="10.5" fill="#8B949E">Xinpu Minsheng</tspan></text>
+<text x="1124" y="1118" transform="rotate(-45 1124 1118)" fill="#3D9BE9">板橋<tspan dx="4" font-weight="700">→</tspan><tspan x="1124" dy="13" font-size="10.5" fill="#3D9BE9">Banqiao</tspan></text>
+<text x="1166" y="1118" transform="rotate(-45 1166 1118)" fill="#E6EDF3">板新<tspan x="1166" dy="13" font-size="10.5" fill="#8B949E">Banxin</tspan></text>
+<text x="1208" y="1118" transform="rotate(-45 1208 1118)" fill="#E6EDF3">中原<tspan x="1208" dy="13" font-size="10.5" fill="#8B949E">Zhongyuan</tspan></text>
+<text x="1250" y="1118" transform="rotate(-45 1250 1118)" fill="#E6EDF3">橋和<tspan x="1250" dy="13" font-size="10.5" fill="#8B949E">Qiaohe</tspan></text>
+<text x="1292" y="1118" transform="rotate(-45 1292 1118)" fill="#E6EDF3">中和<tspan x="1292" dy="13" font-size="10.5" fill="#8B949E">Zhonghe</tspan></text>
+<text x="1334" y="1118" transform="rotate(-45 1334 1118)" fill="#FFB02E">景安<tspan dx="4" font-weight="700">→</tspan><tspan x="1334" dy="13" font-size="10.5" fill="#FFB02E">Jingan</tspan></text>
+<text x="1376" y="1118" transform="rotate(-45 1376 1118)" fill="#E6EDF3">景平<tspan x="1376" dy="13" font-size="10.5" fill="#8B949E">Jingping</tspan></text>
+<text x="1418" y="1118" transform="rotate(-45 1418 1118)" fill="#E6EDF3">秀朗橋<tspan x="1418" dy="13" font-size="10.5" fill="#8B949E">Xiulang Bridge</tspan></text>
+<text x="1460" y="1118" transform="rotate(-45 1460 1118)" fill="#E6EDF3">十四張<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Shisizhang</tspan></text>
+<text x="1502" y="1118" transform="rotate(-45 1502 1118)" fill="#E6EDF3">大坪林<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Dapinglin</tspan></text>
+<text x="1436" y="1375" text-anchor="end" fill="#C9B882" font-size="13">安坑輕軌</text>
+<text x="1460" y="1356" transform="rotate(-45 1460 1356)" fill="#E6EDF3">十四張<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Shisizhang</tspan></text>
+<text x="1502" y="1356" transform="rotate(-45 1502 1356)" fill="#E6EDF3">新和國小<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Xinhe Elementary School</tspan></text>
+<text x="1544" y="1356" transform="rotate(-45 1544 1356)" fill="#E6EDF3">陽光運動公園<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Sunshine Sports Park</tspan></text>
+<text x="1586" y="1356" transform="rotate(-45 1586 1356)" fill="#E6EDF3">安康<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Ankang</tspan></text>
+<text x="1628" y="1356" transform="rotate(-45 1628 1356)" fill="#E6EDF3">景文科大<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">Jinwen University of Science and Technology</tspan></text>
+<text x="1670" y="1356" transform="rotate(-45 1670 1356)" fill="#E6EDF3">耕莘安康院區<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Cardinal Tien Hospital An Kang Branch</tspan></text>
+<text x="1712" y="1356" transform="rotate(-45 1712 1356)" fill="#E6EDF3">台北小城<tspan x="1712" dy="13" font-size="10.5" fill="#8B949E">Taipei Xiaocheng</tspan></text>
+<text x="1754" y="1356" transform="rotate(-45 1754 1356)" fill="#E6EDF3">玫瑰中國城<tspan x="1754" dy="13" font-size="10.5" fill="#8B949E">Rose China Town</tspan></text>
+<text x="1796" y="1356" transform="rotate(-45 1796 1356)" fill="#E6EDF3">雙城<tspan x="1796" dy="13" font-size="10.5" fill="#8B949E">Shuangcheng</tspan></text>
+<text x="134" y="1419" text-anchor="end" fill="#A874D6" font-size="13">桃園機場捷運線</text>
+<text x="158" y="1400" transform="rotate(-45 158 1400)" fill="#E6EDF3">老街溪<tspan x="158" dy="13" font-size="10.5" fill="#8B949E">Laojie River</tspan></text>
+<text x="200" y="1400" transform="rotate(-45 200 1400)" fill="#E6EDF3">環北<tspan x="200" dy="13" font-size="10.5" fill="#8B949E">Huanbei</tspan></text>
+<text x="242" y="1400" transform="rotate(-45 242 1400)" fill="#E6EDF3">興南<tspan x="242" dy="13" font-size="10.5" fill="#8B949E">Xingnan</tspan></text>
+<text x="284" y="1400" transform="rotate(-45 284 1400)" fill="#E6EDF3">桃園體育園區<tspan x="284" dy="13" font-size="10.5" fill="#8B949E">Taoyuan Sports Park</tspan></text>
+<text x="326" y="1400" transform="rotate(-45 326 1400)" fill="#E6EDF3">高鐵桃園<tspan x="326" dy="13" font-size="10.5" fill="#8B949E">Taoyuan HSR</tspan></text>
+<text x="368" y="1400" transform="rotate(-45 368 1400)" fill="#E6EDF3">領航<tspan x="368" dy="13" font-size="10.5" fill="#8B949E">Linghang</tspan></text>
+<text x="410" y="1400" transform="rotate(-45 410 1400)" fill="#E6EDF3">橫山<tspan x="410" dy="13" font-size="10.5" fill="#8B949E">Hengshan</tspan></text>
+<text x="452" y="1400" transform="rotate(-45 452 1400)" fill="#E6EDF3">大園<tspan x="452" dy="13" font-size="10.5" fill="#8B949E">Dayuan</tspan></text>
+<text x="494" y="1400" transform="rotate(-45 494 1400)" fill="#E6EDF3">機場旅館<tspan x="494" dy="13" font-size="10.5" fill="#8B949E">Airport Hotel</tspan></text>
+<text x="536" y="1400" transform="rotate(-45 536 1400)" fill="#E6EDF3">機場第二航廈<tspan x="536" dy="13" font-size="10.5" fill="#8B949E">Airport Terminal 2</tspan></text>
+<text x="578" y="1400" transform="rotate(-45 578 1400)" fill="#E6EDF3">機場第一航廈<tspan x="578" dy="13" font-size="10.5" fill="#8B949E">Airport Terminal 1</tspan></text>
+<text x="620" y="1400" transform="rotate(-45 620 1400)" fill="#E6EDF3">坑口<tspan x="620" dy="13" font-size="10.5" fill="#8B949E">Kengkou</tspan></text>
+<text x="662" y="1400" transform="rotate(-45 662 1400)" fill="#E6EDF3">山鼻<tspan x="662" dy="13" font-size="10.5" fill="#8B949E">Shanbi</tspan></text>
+<text x="704" y="1400" transform="rotate(-45 704 1400)" fill="#E6EDF3">林口<tspan x="704" dy="13" font-size="10.5" fill="#8B949E">Linkou</tspan></text>
+<text x="746" y="1400" transform="rotate(-45 746 1400)" fill="#E6EDF3">長庚醫院<tspan x="746" dy="13" font-size="10.5" fill="#8B949E">Chang Gung Memorial Hospital</tspan></text>
+<text x="788" y="1400" transform="rotate(-45 788 1400)" fill="#E6EDF3">體育大學<tspan x="788" dy="13" font-size="10.5" fill="#8B949E">National Taiwan Sport University</tspan></text>
+<text x="830" y="1400" transform="rotate(-45 830 1400)" fill="#E6EDF3">泰山貴和<tspan x="830" dy="13" font-size="10.5" fill="#8B949E">Taishan Guihe</tspan></text>
+<text x="872" y="1400" transform="rotate(-45 872 1400)" fill="#E6EDF3">泰山<tspan x="872" dy="13" font-size="10.5" fill="#8B949E">Taishan</tspan></text>
+<text x="914" y="1400" transform="rotate(-45 914 1400)" fill="#E6EDF3">新莊副都心<tspan x="914" dy="13" font-size="10.5" fill="#8B949E">Xinzhuang Fuduxin</tspan></text>
+<text x="956" y="1400" transform="rotate(-45 956 1400)" fill="#E6EDF3">新北產業園區<tspan x="956" dy="13" font-size="10.5" fill="#8B949E">New Taipei Industrial Park</tspan></text>
+<text x="998" y="1400" transform="rotate(-45 998 1400)" fill="#E6EDF3">三重<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Sanchong</tspan></text>
+<text x="1040" y="1400" transform="rotate(-45 1040 1400)" fill="#F5334F">台北車站<tspan dx="4" font-weight="700">→</tspan><tspan x="1040" dy="13" font-size="10.5" fill="#F5334F">Taipei Main Station</tspan></text>
+<text x="722" y="1587" text-anchor="end" fill="#FFB02E" font-size="13">中和新蘆線</text>
+<text x="746" y="1568" transform="rotate(-45 746 1568)" fill="#E6EDF3">迴龍<tspan x="746" dy="13" font-size="10.5" fill="#8B949E">Huilong</tspan></text>
+<text x="788" y="1568" transform="rotate(-45 788 1568)" fill="#E6EDF3">丹鳳<tspan x="788" dy="13" font-size="10.5" fill="#8B949E">Danfeng</tspan></text>
+<text x="830" y="1568" transform="rotate(-45 830 1568)" fill="#E6EDF3">輔大<tspan x="830" dy="13" font-size="10.5" fill="#8B949E">Fu Jen University</tspan></text>
+<text x="872" y="1568" transform="rotate(-45 872 1568)" fill="#E6EDF3">新莊<tspan x="872" dy="13" font-size="10.5" fill="#8B949E">Xinzhuang</tspan></text>
+<text x="914" y="1568" transform="rotate(-45 914 1568)" fill="#E6EDF3">頭前庄<tspan x="914" dy="13" font-size="10.5" fill="#8B949E">Touqianzhuang</tspan></text>
+<text x="956" y="1568" transform="rotate(-45 956 1568)" fill="#E6EDF3">先嗇宮<tspan x="956" dy="13" font-size="10.5" fill="#8B949E">Xianse Temple</tspan></text>
+<text x="998" y="1568" transform="rotate(-45 998 1568)" fill="#E6EDF3">三重<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Sanchong</tspan></text>
+<text x="1040" y="1568" transform="rotate(-45 1040 1568)" fill="#E6EDF3">菜寮<tspan x="1040" dy="13" font-size="10.5" fill="#8B949E">Cailiao</tspan></text>
+<text x="1082" y="1568" transform="rotate(-45 1082 1568)" fill="#E6EDF3">台北橋<tspan x="1082" dy="13" font-size="10.5" fill="#8B949E">Taipei Bridge</tspan></text>
+<text x="1124" y="1568" transform="rotate(-45 1124 1568)" fill="#E6EDF3">大橋頭<tspan x="1124" dy="13" font-size="10.5" fill="#8B949E">Daqiaotou</tspan></text>
+<text x="1166" y="1568" transform="rotate(-45 1166 1568)" fill="#F5334F">民權西路<tspan dx="4" font-weight="700">→</tspan><tspan x="1166" dy="13" font-size="10.5" fill="#F5334F">Minquan W. Rd.</tspan></text>
+<text x="1208" y="1568" transform="rotate(-45 1208 1568)" fill="#E6EDF3">中山國小<tspan x="1208" dy="13" font-size="10.5" fill="#8B949E">Zhongshan Elementary School</tspan></text>
+<text x="1250" y="1568" transform="rotate(-45 1250 1568)" fill="#E6EDF3">行天宮<tspan x="1250" dy="13" font-size="10.5" fill="#8B949E">Xingtian Temple</tspan></text>
+<text x="1292" y="1568" transform="rotate(-45 1292 1568)" fill="#1FA97A">松江南京<tspan dx="4" font-weight="700">→</tspan><tspan x="1292" dy="13" font-size="10.5" fill="#1FA97A">Songjiang Nanjing</tspan></text>
+<text x="1334" y="1568" transform="rotate(-45 1334 1568)" fill="#E6EDF3">忠孝新生<tspan x="1334" dy="13" font-size="10.5" fill="#8B949E">Zhongxiao Xinsheng</tspan></text>
+<text x="1376" y="1568" transform="rotate(-45 1376 1568)" fill="#F5334F">東門<tspan dx="4" font-weight="700">→</tspan><tspan x="1376" dy="13" font-size="10.5" fill="#F5334F">Dongmen</tspan></text>
+<text x="1418" y="1568" transform="rotate(-45 1418 1568)" fill="#1FA97A">古亭<tspan dx="4" font-weight="700">→</tspan><tspan x="1418" dy="13" font-size="10.5" fill="#1FA97A">Guting</tspan></text>
+<text x="1460" y="1568" transform="rotate(-45 1460 1568)" fill="#E6EDF3">頂溪<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Dingxi</tspan></text>
+<text x="1502" y="1568" transform="rotate(-45 1502 1568)" fill="#E6EDF3">永安市場<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Yongan Market</tspan></text>
+<text x="1544" y="1568" transform="rotate(-45 1544 1568)" fill="#E6EDF3">景安<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Jingan</tspan></text>
+<text x="1586" y="1568" transform="rotate(-45 1586 1568)" fill="#E6EDF3">南勢角<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Nanshijiao</tspan></text>
+<text x="910" y="1646" transform="rotate(45 910 1646)" fill="#E6EDF3">蘆洲<tspan x="910" dy="13" font-size="10.5" fill="#8B949E">Luzhou</tspan></text>
+<text x="952" y="1646" transform="rotate(45 952 1646)" fill="#E6EDF3">三民高中<tspan x="952" dy="13" font-size="10.5" fill="#8B949E">Sanmin Senior High School</tspan></text>
+<text x="994" y="1646" transform="rotate(45 994 1646)" fill="#E6EDF3">徐匯中學<tspan x="994" dy="13" font-size="10.5" fill="#8B949E">St.lgnatius High School</tspan></text>
+<text x="1036" y="1646" transform="rotate(45 1036 1646)" fill="#E6EDF3">三和國中<tspan x="1036" dy="13" font-size="10.5" fill="#8B949E">Sanhe Junior High School</tspan></text>
+<text x="1078" y="1646" transform="rotate(45 1078 1646)" fill="#E6EDF3">三重國小<tspan x="1078" dy="13" font-size="10.5" fill="#8B949E">Sanchong Elementary School</tspan></text>
+<text x="932" y="1951" text-anchor="end" fill="#3D9BE9" font-size="13">板南線</text>
+<text x="956" y="1932" transform="rotate(-45 956 1932)" fill="#E6EDF3">南港展覽館<tspan x="956" dy="13" font-size="10.5" fill="#8B949E">Taipei Nangang Exhibition Center</tspan></text>
+<text x="998" y="1932" transform="rotate(-45 998 1932)" fill="#E6EDF3">南港<tspan x="998" dy="13" font-size="10.5" fill="#8B949E">Nangang</tspan></text>
+<text x="1040" y="1932" transform="rotate(-45 1040 1932)" fill="#E6EDF3">昆陽<tspan x="1040" dy="13" font-size="10.5" fill="#8B949E">Kunyang</tspan></text>
+<text x="1082" y="1932" transform="rotate(-45 1082 1932)" fill="#E6EDF3">後山埤<tspan x="1082" dy="13" font-size="10.5" fill="#8B949E">Houshanpi</tspan></text>
+<text x="1124" y="1932" transform="rotate(-45 1124 1932)" fill="#E6EDF3">永春<tspan x="1124" dy="13" font-size="10.5" fill="#8B949E">Yongchun</tspan></text>
+<text x="1166" y="1932" transform="rotate(-45 1166 1932)" fill="#E6EDF3">市政府<tspan x="1166" dy="13" font-size="10.5" fill="#8B949E">Taipei City Hall</tspan></text>
+<text x="1208" y="1932" transform="rotate(-45 1208 1932)" fill="#E6EDF3">國父紀念館<tspan x="1208" dy="13" font-size="10.5" fill="#8B949E">Sun Yat-Sen Memorial Hall</tspan></text>
+<text x="1250" y="1932" transform="rotate(-45 1250 1932)" fill="#E6EDF3">忠孝敦化<tspan x="1250" dy="13" font-size="10.5" fill="#8B949E">Zhongxiao Dunhua</tspan></text>
+<text x="1292" y="1932" transform="rotate(-45 1292 1932)" fill="#E6EDF3">忠孝復興<tspan x="1292" dy="13" font-size="10.5" fill="#8B949E">Zhongxiao Fuxing</tspan></text>
+<text x="1334" y="1932" transform="rotate(-45 1334 1932)" fill="#E6EDF3">忠孝新生<tspan x="1334" dy="13" font-size="10.5" fill="#8B949E">Zhongxiao Xinsheng</tspan></text>
+<text x="1376" y="1932" transform="rotate(-45 1376 1932)" fill="#E6EDF3">善導寺<tspan x="1376" dy="13" font-size="10.5" fill="#8B949E">Shandao Temple</tspan></text>
+<text x="1418" y="1932" transform="rotate(-45 1418 1932)" fill="#F5334F">台北車站<tspan dx="4" font-weight="700">→</tspan><tspan x="1418" dy="13" font-size="10.5" fill="#F5334F">Taipei Main Station</tspan></text>
+<text x="1460" y="1932" transform="rotate(-45 1460 1932)" fill="#E6EDF3">西門<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Ximen</tspan></text>
+<text x="1502" y="1932" transform="rotate(-45 1502 1932)" fill="#E6EDF3">龍山寺<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Longshan Temple</tspan></text>
+<text x="1544" y="1932" transform="rotate(-45 1544 1932)" fill="#E6EDF3">江子翠<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Jiangzicui</tspan></text>
+<text x="1586" y="1932" transform="rotate(-45 1586 1932)" fill="#E6EDF3">新埔<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Xinpu</tspan></text>
+<text x="1628" y="1932" transform="rotate(-45 1628 1932)" fill="#E6EDF3">板橋<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">Banqiao</tspan></text>
+<text x="1670" y="1932" transform="rotate(-45 1670 1932)" fill="#E6EDF3">府中<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Fuzhong</tspan></text>
+<text x="1712" y="1932" transform="rotate(-45 1712 1932)" fill="#E6EDF3">亞東醫院<tspan x="1712" dy="13" font-size="10.5" fill="#8B949E">Far Eastern Hospital</tspan></text>
+<text x="1754" y="1932" transform="rotate(-45 1754 1932)" fill="#E6EDF3">海山<tspan x="1754" dy="13" font-size="10.5" fill="#8B949E">Haishan</tspan></text>
+<text x="1796" y="1932" transform="rotate(-45 1796 1932)" fill="#E6EDF3">土城<tspan x="1796" dy="13" font-size="10.5" fill="#8B949E">Tucheng</tspan></text>
+<text x="1838" y="1932" transform="rotate(-45 1838 1932)" fill="#E6EDF3">永寧<tspan x="1838" dy="13" font-size="10.5" fill="#8B949E">Yongning</tspan></text>
+<text x="1880" y="1932" transform="rotate(-45 1880 1932)" fill="#E6EDF3">頂埔<tspan x="1880" dy="13" font-size="10.5" fill="#8B949E">Dingpu</tspan></text>
+<text x="1394" y="2119" text-anchor="end" fill="#8CCBF2" font-size="13">三鶯線</text>
+<text x="1418" y="2100" transform="rotate(-45 1418 2100)" fill="#E6EDF3">鶯桃福德<tspan x="1418" dy="13" font-size="10.5" fill="#8B949E">Yingtao Fude</tspan></text>
+<text x="1460" y="2100" transform="rotate(-45 1460 2100)" fill="#E6EDF3">永吉公園<tspan x="1460" dy="13" font-size="10.5" fill="#8B949E">Yongji Park</tspan></text>
+<text x="1502" y="2100" transform="rotate(-45 1502 2100)" fill="#E6EDF3">國華<tspan x="1502" dy="13" font-size="10.5" fill="#8B949E">Guohua</tspan></text>
+<text x="1544" y="2100" transform="rotate(-45 1544 2100)" fill="#E6EDF3">陶瓷老街<tspan x="1544" dy="13" font-size="10.5" fill="#8B949E">Ceramics Old Street</tspan></text>
+<text x="1586" y="2100" transform="rotate(-45 1586 2100)" fill="#E6EDF3">鶯歌車站<tspan x="1586" dy="13" font-size="10.5" fill="#8B949E">Yingge Station</tspan></text>
+<text x="1628" y="2100" transform="rotate(-45 1628 2100)" fill="#E6EDF3">台北大學<tspan x="1628" dy="13" font-size="10.5" fill="#8B949E">National Taipei University</tspan></text>
+<text x="1670" y="2100" transform="rotate(-45 1670 2100)" fill="#E6EDF3">三峽<tspan x="1670" dy="13" font-size="10.5" fill="#8B949E">Sanxia</tspan></text>
+<text x="1712" y="2100" transform="rotate(-45 1712 2100)" fill="#E6EDF3">龍埔<tspan x="1712" dy="13" font-size="10.5" fill="#8B949E">Longpu</tspan></text>
+<text x="1754" y="2100" transform="rotate(-45 1754 2100)" fill="#E6EDF3">橫溪<tspan x="1754" dy="13" font-size="10.5" fill="#8B949E">Hengxi</tspan></text>
+<text x="1796" y="2100" transform="rotate(-45 1796 2100)" fill="#E6EDF3">長壽山<tspan x="1796" dy="13" font-size="10.5" fill="#8B949E">Changshoushan</tspan></text>
+<text x="1838" y="2100" transform="rotate(-45 1838 2100)" fill="#E6EDF3">媽祖田<tspan x="1838" dy="13" font-size="10.5" fill="#8B949E">Mazutian</tspan></text>
+<text x="1880" y="2100" transform="rotate(-45 1880 2100)" fill="#E6EDF3">頂埔<tspan x="1880" dy="13" font-size="10.5" fill="#8B949E">Dingpu</tspan></text>
+</g>
+<g font-family="Menlo,Consolas,'PingFang TC',monospace" font-size="13" font-weight="600">
+<rect x="1914" y="216" width="218" height="26" rx="13" fill="#F0826A"/><text x="1925" y="234" fill="#0D1117">NTRT-V-淡海輕軌-Danhai-LRT</text>
+<rect x="1914" y="391" width="287" height="26" rx="13" fill="#F5334F"/><text x="1925" y="409" fill="#0D1117">TRTC-R-淡水信義線-Tamsui-Xinyi-Line</text>
+<rect x="1914" y="657" width="213" height="26" rx="13" fill="#C9924A"/><text x="1925" y="675" fill="#0D1117">TRTC-BR-文湖線-Wenhu-Line</text>
+<rect x="1893" y="783" width="281" height="26" rx="13" fill="#8FD14F"/><text x="1904" y="801" fill="#0D1117">TRTCMG-MK-貓空纜車-Maokong-Gondola</text>
+<rect x="1914" y="937" width="319" height="26" rx="13" fill="#1FA97A"/><text x="1925" y="955" fill="#0D1117">TRTC-G-松山新店線-Songshan-Xindian-Line</text>
+<rect x="1914" y="1119" width="228" height="26" rx="13" fill="#FFDB2E"/><text x="1925" y="1137" fill="#0D1117">NTMC-Y-環狀線-Circular-Line</text>
+<rect x="1914" y="1357" width="218" height="26" rx="13" fill="#C9B882"/><text x="1925" y="1375" fill="#0D1117">NTRT-K-安坑輕軌-Ankeng-LRT</text>
+<rect x="1914" y="1401" width="306" height="26" rx="13" fill="#A874D6"/><text x="1925" y="1419" fill="#0D1117">TYMC-A-桃園機場捷運線-Airport-MRT-Line</text>
+<rect x="1914" y="1569" width="295" height="26" rx="13" fill="#FFB02E"/><text x="1925" y="1587" fill="#0D1117">TRTC-O-中和新蘆線-Zhonghe-Xinlu-Line</text>
+<rect x="1914" y="1933" width="221" height="26" rx="13" fill="#3D9BE9"/><text x="1925" y="1951" fill="#0D1117">TRTC-BL-板南線-Bannan-Line</text>
+<rect x="1893" y="2101" width="228" height="26" rx="13" fill="#8CCBF2"/><text x="1904" y="2119" fill="#0D1117">NTMC-LB-三鶯線-Sanying-Line</text>
+</g>
+<circle cx="2354" cy="994" r="11" fill="#fff" stroke="#E6EDF3" stroke-width="4"/>
+<text x="2378" y="994" font-size="17" font-weight="700" fill="#E6EDF3">Start Here<tspan x="2378" dy="20" font-family="Menlo,Consolas,monospace" font-size="13" fill="#8B949E">main</tspan></text>
+</svg>
